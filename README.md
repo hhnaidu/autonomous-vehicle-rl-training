@@ -206,15 +206,11 @@ Edit `/home/harsh/project-1/rl-dashboard-nextgen/server.js` line ~120:
 
 Want to share your dashboard with others? Deploy it to the cloud!
 
-### Quick Deploy to Railway (Recommended)
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new)
-
-**Free tier available** • Takes 2 minutes
-
-### Other Options
-- **GitHub Pages** (free, frontend only)
+### Recommended Options
+- **Railway** (free tier, easiest)
 - **Vercel** (free, React optimized)
-- **DigitalOcean** ($5/month)
+- **DigitalOcean** ($5/month, full control)
+- **Heroku** ($7+/month)
 - **Self-hosted** (any server)
 
 See [DEPLOYMENT.md](DEPLOYMENT.md) for complete deployment guide.
@@ -233,7 +229,6 @@ For detailed training metrics, check the browser console (F12) for WebSocket mes
 
 ## Quick Links
 
-- 📊 **Live Demo**: Coming soon (deploy using DEPLOYMENT.md)
 - 🔗 **GitHub Repository**: https://github.com/hhnaidu/autonomous-vehicle-rl-training
 - 📝 **Deployment Guide**: [DEPLOYMENT.md](DEPLOYMENT.md)
 - 🐛 **Issues**: Report on GitHub Issues
