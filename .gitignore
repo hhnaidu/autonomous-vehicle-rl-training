@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+.venv/
+*.pyc
+__pycache__/
+
+# Build files
+build/
+dist/
+*.o
+*.so
+*.a
+CMakeFiles/
+Makefile
+cmake_install.cmake
+CMakeCache.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+.log
+
+# Secrets
+.env
+.env.local
+
+# Node
+npm-debug.log
+
+# React
+client/build/
+.cache
+
+# RL Training
+*.bin
+*.pkl
+*.csv
+
+# Temporary
+.tmp/
+temp/

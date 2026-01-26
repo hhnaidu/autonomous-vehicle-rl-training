@@ -1,0 +1,14 @@
+{
+  "episode": 553,
+  "step": 236,
+  "total_reward": -187.550,
+  "avg_reward": -96.007,
+  "epsilon": 0.0500,
+  "position": {"x": 437.38, "y": 243.79},
+  "angle": -71.79,
+  "speed": -0.225,
+  "steering": 0.200,
+  "sensors": {"front": 0.8, "left": 0.1, "right": 0.4, "front_left": 0.1, "front_right": 1.0},
+  "collisions": 1,
+  "last_action": "DONE"
+}
