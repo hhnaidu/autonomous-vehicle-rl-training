@@ -202,11 +202,39 @@ Edit `/home/harsh/project-1/rl-dashboard-nextgen/server.js` line ~120:
 - **Frontend**: React, Recharts, styled-components
 - **Communication**: WebSocket (real-time), REST API (fallback)
 
+## Deployment
+
+Want to share your dashboard with others? Deploy it to the cloud!
+
+### Quick Deploy to Railway (Recommended)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new)
+
+**Free tier available** • Takes 2 minutes
+
+### Other Options
+- **GitHub Pages** (free, frontend only)
+- **Vercel** (free, React optimized)
+- **DigitalOcean** ($5/month)
+- **Self-hosted** (any server)
+
+See [DEPLOYMENT.md](DEPLOYMENT.md) for complete deployment guide.
+
 ## Status
 
 ✅ System is fully operational and ready to use.
 - Simulator: Running and training continuously
 - Dashboard: Live at http://localhost:3000
+- Deployment: Ready for cloud hosting (see DEPLOYMENT.md)
 - No external dependencies or complex setup needed
 
 For detailed training metrics, check the browser console (F12) for WebSocket messages.
+
+---
+
+## Quick Links
+
+- 📊 **Live Demo**: Coming soon (deploy using DEPLOYMENT.md)
+- 🔗 **GitHub Repository**: https://github.com/hhnaidu/autonomous-vehicle-rl-training
+- 📝 **Deployment Guide**: [DEPLOYMENT.md](DEPLOYMENT.md)
+- 🐛 **Issues**: Report on GitHub Issues
+- 💬 **Discussions**: GitHub Discussions
