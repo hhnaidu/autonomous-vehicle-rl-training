@@ -1,0 +1,23 @@
+{
+  "name": "rl-dashboard-nextgen",
+  "version": "1.0.0",
+  "description": "God-tier React + Node.js dashboard for RL Autonomous Vehicle",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "npm --prefix client run build",
+    "client:install": "npm --prefix client install",
+    "start:local": "npm run build && node server.js",
+    "smoke:local": "node scripts/local-smoke-test.js",
+    "simulator:start": "../autonomus/autonomous-rl-vehicle/simulator/start_web_simulator.sh"
+  },
+  "keywords": ["reinforcement-learning", "dashboard", "websocket"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.13.0",
+    "cors": "^2.8.5"
+  }
+}

@@ -1,0 +1,34 @@
+================================================================================
+         AUTONOMOUS VEHICLE RL TRAINING - REPOSITORY NOTES
+================================================================================
+
+This repo has been cleaned down to one Markdown guide:
+
+  README.md
+
+Use README.md for:
+  - local setup
+  - localhost run instructions
+  - API overview
+  - persistence and recovery notes
+  - reusable env and service templates under deploy/
+
+Current git notes:
+  - branch: main
+  - remote: not configured yet
+  - ignored local runtime state: autonomus/autonomous-rl-vehicle/simulator/state.json
+
+If you want to push later:
+
+  cd /home/harsh/autonomous-vehicle-rl-training-main
+  git remote add origin https://github.com/YOUR_USERNAME/autonomous-vehicle-rl-training.git
+  git push -u origin main
+
+If Git prompts for a password over HTTPS, use a GitHub Personal Access Token.
+
+Helpful references:
+  - README.md
+  - https://docs.github.com/
+  - https://github.com/settings/tokens
+
+================================================================================

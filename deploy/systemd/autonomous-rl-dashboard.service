@@ -1,0 +1,17 @@
+[Unit]
+Description=Autonomous Vehicle RL Dashboard
+After=network.target autonomous-rl-simulator.service
+Wants=autonomous-rl-simulator.service
+
+[Service]
+Type=simple
+User=avrl
+Group=avrl
+WorkingDirectory=/srv/av-rl/rl-dashboard-nextgen
+EnvironmentFile=/etc/av-rl/dashboard.env
+ExecStart=/usr/bin/node /srv/av-rl/rl-dashboard-nextgen/server.js
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

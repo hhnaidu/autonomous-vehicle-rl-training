@@ -1,0 +1,16 @@
+[Unit]
+Description=Autonomous Vehicle RL Simulator
+After=network.target
+
+[Service]
+Type=simple
+User=avrl
+Group=avrl
+WorkingDirectory=/srv/av-rl/autonomus/autonomous-rl-vehicle/simulator
+EnvironmentFile=/etc/av-rl/simulator.env
+ExecStart=/srv/av-rl/autonomus/autonomous-rl-vehicle/simulator/start_web_simulator.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
